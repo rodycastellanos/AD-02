@@ -1,0 +1,12 @@
+/* Hacer que el color de todos los elementos H1 sea verde */
+h1 {
+  color: green;
+}
+/* Crear la clase "blue" y aplicar el color azul al texto. */
+.blue{
+    color: blue;
+}
+/* Crear un ID iqual a "red" y aplicar el color rojo al texto. */
+#red{
+    color: red;
+}
